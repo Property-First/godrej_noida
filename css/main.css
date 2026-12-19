@@ -84,7 +84,7 @@ form {
   border-radius: 10px;
   font-size: 13px;
   font-weight: 500;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
   transition: 0.3s;
 }
 
@@ -126,7 +126,7 @@ form {
 
   display: grid;
   grid-template-columns: 1fr;  /* mobile: 1 per row */
-  gap: 1.5rem;
+  gap: 1rem;
 }
 
 .property-list li div {
@@ -497,7 +497,7 @@ section {
   text-align: left;
 }
 .Highlights .dnTextOuter .aboutContent {
-  text-align: center;
+  text-align: justify;
 }
 .Highlights .dnTextOuter .dnBroBtnOuter {
   text-align: center;
@@ -862,7 +862,7 @@ section {
 }
 .Location .bodyContent .conContent .conContentInner ul {
   margin: 0;
-  font-size: 14px;
+  font-size: 13px;
 }
 .Location .bodyContent .locTabsOuter {
   background: #ffffff;
@@ -1500,3 +1500,30 @@ section {
   border-radius: 300px;
   z-index: -1;
 }/*# sourceMappingURL=main.css.map */
+
+
+.location-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.location-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 5px;
+    padding: 5px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.location-list li strong {
+    text-align: left;
+}
+
+.location-list li span {
+    text-align: right;
+    white-space: nowrap;
+    color: #666;
+}
